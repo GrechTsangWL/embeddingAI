@@ -1,0 +1,2 @@
+# embeddingAI
+Embedding AI repository
